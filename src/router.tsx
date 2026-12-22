@@ -1,3 +1,4 @@
+import { WatchBoardPage } from '@/pages/WatchBoardPage'
 import { createBrowserRouter } from 'react-router-dom'
 import { RequireAuth, RequireMember } from '@/App'
 import { LoginPage } from '@/pages/LoginPage'
@@ -22,6 +23,7 @@ export const router = createBrowserRouter([
     children: [
       { path: '/', element: <LandingRedirect /> },
       // 공유 링크 — 비회원(게스트)도 협업 참여 가능.
+      { path: '/boards/:boardId/watch', element: <WatchBoardPage /> },
       { path: '/boards/:boardId', element: <BoardEditPage /> },
     ],
   },

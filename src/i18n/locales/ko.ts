@@ -3,6 +3,7 @@ import type { Messages } from '@/i18n/types'
 // 한국어. 키 누락/오타, en 에 없는 키는 타입 에러가 난다(Messages 타입).
 // {param} 자리표시자와 <b>/<kbd> 태그는 en 과 같은 이름으로 유지한다.
 const ko: Messages = {
+ live: { fit: '전체 보드 보기', title: '에이전트 실시간 관찰', connecting: '연결 중…', connected: '실시간 · 읽기 전용', denied: '초대된 계정으로 로그인해야 관찰할 수 있습니다.' },
   app: {
     name: 'Whiteboard',
     documentTitle: 'Whiteboard — 협업 아키텍처 캔버스',
