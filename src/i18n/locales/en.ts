@@ -6,6 +6,7 @@
 // - 값 안의 {name} 은 t(key, { name }) 로 치환된다. 자리표시자 이름도 타입 검사 대상.
 // - <b>, <kbd>, <strong>, <code> 태그는 <Rich> 컴포넌트로 렌더할 때만 해석된다.
 const en = {
+ live: { fit: 'Fit board', title: 'Live agent observation', connecting: 'Connecting…', connected: 'Live · read only', denied: 'Sign in with an invited account to watch this board.' },
   app: {
     name: 'Whiteboard',
     documentTitle: 'Whiteboard — collaborative architecture canvas',
